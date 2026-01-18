@@ -1,0 +1,37 @@
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0   0     0   0     0     0     0  --:--:-- --:--:-- --:--:--     0* Host start.spring.io:443 was resolved.
+* IPv6: (none)
+* IPv4: 172.64.145.101, 104.18.42.155
+*   Trying 172.64.145.101:443...
+* schannel: disabled automatic use of client certificate
+* ALPN: curl offers http/1.1
+* ALPN: server accepted http/1.1
+* Established connection to start.spring.io (172.64.145.101 port 443) from 172.30.1.22 port 10959 
+* using HTTP/1.x
+> GET /starter.zip?dependencies=web,lombok,data-jpa,h2,security,validation&type=gradle-project&javaVersion=21&bootVersion=3.3.0&baseDir=backend&groupId=com.example&artifactId=blog-backend&name=blog-backend HTTP/1.1
+> Host: start.spring.io
+> User-Agent: curl/8.17.0
+> Accept: */*
+> 
+* Request completely sent off
+* schannel: remote party requests renegotiation
+* schannel: renegotiating SSL/TLS connection
+* schannel: SSL/TLS connection renegotiated
+< HTTP/1.1 400 Bad Request
+< Date: Sun, 18 Jan 2026 14:49:13 GMT
+< Content-Type: application/json
+< Transfer-Encoding: chunked
+< Connection: keep-alive
+< CF-RAY: 9bfee5cebfafaa38-ICN
+< content-disposition: inline;filename=f.txt
+< vary: accept-encoding
+< strict-transport-security: max-age=15552000; includeSubDomains
+< CF-Cache-Status: MISS
+< Set-Cookie: __cf_bm=hFd_xynRzmWJEJ.NX6iDVewiO.xva_zhvRajqVYwufI-1768747753-1.0.1.1-_a1qAoJhyY115b4C7Hdx1hJucDY36Zs7LvHMB2vplH33Dp0YZW4zmjgzvXWbTrqVTNJtDzhr05AYJ.SzKmbX1j8mgzpQBcIqr6v5gKKRAI8; path=/; expires=Sun, 18-Jan-26 15:19:13 GMT; domain=.spring.io; HttpOnly; Secure; SameSite=None
+< Server: cloudflare
+< alt-svc: h3=":443"; ma=86400
+< 
+{ [205 bytes data]
+100   194   0   194   0     0   601     0  --:--:-- --:--:-- --:--:--   606
+* Connection #0 to host start.spring.io:443 left intact
